@@ -1,5 +1,36 @@
 OOPs->
-full form - Object Oriented Programming
+full form - Object Oriented Programming.
+
 Object- means real world entity, like pen, car, bus, home etc.
+Object has two things:
+1. Properties/State.
+2. Behaviour/Function.
+
+example:
+Dog,
+1.Properties-Colour,Breed,Age etc.
+2.Behaviours-Bark,Sleep,Eat etc.
+
+To create a Object, a class is required.
+class is templete which contain properties and Behaviours.
+
+class Structure->
+
+class className{
+    data Variables
+    data methods
+}
+
+class Main{
+    main(){
+        Object Creation using new Keyword
+        className obj=new className();
+        obj is a reference variable by using ref variable we access class data(public) and methods(public)
+        like that-> obj.data
+    }
+}
+
+
+
 
 

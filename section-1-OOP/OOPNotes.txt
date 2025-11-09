@@ -1,0 +1,5 @@
+OOPs->
+full form - Object Oriented Programming
+Object- means real world entity, like pen, car, bus, home etc.
+
+
